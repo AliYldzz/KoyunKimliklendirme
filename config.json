@@ -1,0 +1,5 @@
+{
+    "dataset": "datasets/",
+    "models": "models/",
+    "results": "results/"
+}

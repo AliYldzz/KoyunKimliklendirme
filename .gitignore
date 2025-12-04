@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.h5
+*.pkl
+*.pt
+*.onnx
+*.xlsx
+*.csv
+*.png
+*.jpg
+.DS_Store
+Thumbs.db
+venv/
